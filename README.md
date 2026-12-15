@@ -11,8 +11,8 @@ I’m **R Prithivika**, a second-year **B.Tech CSE (AI/ML)** student at **SRMIST
 ## Education, experience & community
 
 - **B.Tech CSE (AI/ML)** — SRMIST, Ramapuram, Chennai · Second year · CGPA 10.0
-- **Generative AI track intern** — Prodigy InfoTech
-- **Web Development & Designing track intern** — Oasis Infobyte
+- **Generative AI intern** — Prodigy InfoTech
+- **Web Development & Designing intern** — Oasis Infobyte
 - **Contributor** — GSSoC 2026
 - **Member** — CodeKrafters Club
 
@@ -25,7 +25,7 @@ I’m **R Prithivika**, a second-year **B.Tech CSE (AI/ML)** student at **SRMIST
 | [MetroMind](https://github.com/prithivika2007/SIH-Prototype) | KMRL mission-control interface for workforce, document workflow, analytics, and AI-assisted operations. | [Live demo](https://metromindai.vercel.app) |
 | [FarmFuture](https://github.com/prithivika2007/FarmFuture) | Static weather-indexed crop-insurance prototype with mock policies and simulated payout triggers. | [Live demo](https://prithivika2007.github.io/FarmFuture/index.html) |
 | [SafeHire-AI](https://github.com/prithivika2007/SafeHire-AI) | Browser-based career re-entry assistant with resume, roadmap, interview, and Gemini-powered guidance pages. | [Live demo](https://prithivika2007.github.io/SafeHire-AI/) |
-| [MOM_frontend](https://github.com/prithivika2007/MOM_frontend) | Chrome extension interface for capturing meeting details and displaying a meeting dashboard. | [Live demo](https://prithivika2007.github.io/MOM_frontend/) |
+| [MOM_frontend](https://github.com/prithivika2007/MOM_frontend) | Chrome extension interface for capturing meeting details and displaying a meeting dashboard. | Demo: coming soon |(https://prithivika2007.github.io/MOM_frontend/) |
 | [MediChain](https://github.com/prithivika2007/MediChain) | React demo for medicine verification, batch registration, supply-chain recording, and recall dashboards. | Demo: coming soon |
 
 ## Technologies in my projects
