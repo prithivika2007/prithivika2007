@@ -13,8 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5.6.0
         with:
           python-version: "3.12"
@@ -22,23 +20,12 @@ jobs:
         run: python scripts/generate_heatmap.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit updated heatmap on its own branch
+      - name: Commit updated heatmap
         run: |
-          branch="automation/daily-heatmap-update"
-          cp assets/contribution-heatmap.svg "$RUNNER_TEMP/contribution-heatmap.svg"
-          git fetch origin main
-          if git ls-remote --exit-code --heads origin "$branch" >/dev/null; then
-            git fetch origin "$branch"
-            git switch --force-create "$branch" FETCH_HEAD
-            git merge --no-edit origin/main
-          else
-            git switch --create "$branch" origin/main
-          fi
-          cp "$RUNNER_TEMP/contribution-heatmap.svg" assets/contribution-heatmap.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contribution-heatmap.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: update contribution heatmap"
-            git push --set-upstream origin "$branch"
+            git push
           fi
