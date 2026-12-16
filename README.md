@@ -24,44 +24,33 @@ I’m **R Prithivika**, a second-year **B.Tech CSE (AI/ML)** student at **SRMIST
 
 | Project | Description | Links |
 | --- | --- | --- |
-| [RAKSHAQ](https://github.com/prithivika2007/RAKSHAQ) | Employee commute portal with a FastAPI/SQLite service, trip telemetry, and a security dashboard. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/RAKSHAQ) [![Live demo](https://img.shields.io/badge/Live%20demo-Open-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://rakshaq.vercel.app) |
-| [TrafficOS-Aimora](https://github.com/prithivika2007/TrafficOS-Aimora) | Traffic-signal simulation applying scheduling algorithms, emergency prioritization, and a safety layer. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/TrafficOS-Aimora) [![Live demo](https://img.shields.io/badge/Live%20demo-Open-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://traffic-os-aimora.vercel.app) |
-| [MetroMind](https://github.com/prithivika2007/SIH-Prototype) | KMRL mission-control interface for workforce, document workflow, analytics, and AI-assisted operations. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/SIH-Prototype) [![Live demo](https://img.shields.io/badge/Live%20demo-Open-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://metromindai.vercel.app) |
-| [FarmFuture](https://github.com/prithivika2007/FarmFuture) | Static weather-indexed crop-insurance prototype with mock policies and simulated payout triggers. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/FarmFuture) [![Live demo](https://img.shields.io/badge/Live%20demo-Open-701A3D?style=flat&logo=githubpages&logoColor=E5B5C7&labelColor=190B12)](https://prithivika2007.github.io/FarmFuture/index.html) |
-| [SafeHire-AI](https://github.com/prithivika2007/SafeHire-AI) | Browser-based career re-entry assistant with resume, roadmap, interview, and Gemini-powered guidance pages. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/SafeHire-AI) [![Live demo](https://img.shields.io/badge/Live%20demo-Open-701A3D?style=flat&logo=githubpages&logoColor=E5B5C7&labelColor=190B12)](https://prithivika2007.github.io/SafeHire-AI/) |
-| [MOM_frontend](https://github.com/prithivika2007/MOM_frontend) | Chrome extension interface for capturing meeting details and displaying a meeting dashboard. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/MOM_frontend) Demo: coming soon |
-| [MediChain](https://github.com/prithivika2007/MediChain) | React demo for medicine verification, batch registration, supply-chain recording, and recall dashboards. | [![Repo](https://img.shields.io/badge/Repo-Open-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/MediChain) Demo: coming soon |
+| **RAKSHAQ** | Employee commute portal with a FastAPI/SQLite service, trip telemetry, and a security dashboard. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/RAKSHAQ) [![Live demo](https://img.shields.io/badge/Live%20demo-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://rakshaq.vercel.app) |
+| **TrafficOS-Aimora** | Traffic-signal simulation applying scheduling algorithms, emergency prioritization, and a safety layer. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/TrafficOS-Aimora) [![Live demo](https://img.shields.io/badge/Live%20demo-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://traffic-os-aimora.vercel.app) |
+| **MetroMind** | KMRL mission-control interface for workforce, document workflow, analytics, and AI-assisted operations. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/SIH-Prototype) [![Live demo](https://img.shields.io/badge/Live%20demo-701A3D?style=flat&logo=vercel&logoColor=E5B5C7&labelColor=190B12)](https://metromindai.vercel.app) |
+| **FarmFuture** | Static weather-indexed crop-insurance prototype with mock policies and simulated payout triggers. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/FarmFuture) [![Live demo](https://img.shields.io/badge/Live%20demo-701A3D?style=flat&logo=githubpages&logoColor=E5B5C7&labelColor=190B12)](https://prithivika2007.github.io/FarmFuture/index.html) |
+| **SafeHire-AI** | Browser-based career re-entry assistant with resume, roadmap, interview, and Gemini-powered guidance pages. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/SafeHire-AI) [![Live demo](https://img.shields.io/badge/Live%20demo-701A3D?style=flat&logo=githubpages&logoColor=E5B5C7&labelColor=190B12)](https://prithivika2007.github.io/SafeHire-AI/) |
+| **MOM_frontend** | Chrome extension interface for capturing meeting details and displaying a meeting dashboard. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/MOM_frontend) Demo: coming soon |
+| **MediChain** | React demo for medicine verification, batch registration, supply-chain recording, and recall dashboards. | [![Repo](https://img.shields.io/badge/Repo-701A3D?style=flat&logo=github&logoColor=E5B5C7&labelColor=190B12)](https://github.com/prithivika2007/MediChain) Demo: coming soon |
 
 ![Technologies in my projects](assets/section-tech.svg)
 
 **Languages**<br>
-![JavaScript, TypeScript, HTML, CSS and Python icons](https://skillicons.dev/icons?i=js,ts,html,css,py&theme=dark)
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,py&theme=dark" height="48" alt="JavaScript, TypeScript, HTML, CSS and Python icons" />
 
 **Frontend**<br>
-![React, Vite and Tailwind CSS icons](https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark)
-![Leaflet icon](https://img.shields.io/badge/Leaflet-701A3D?style=flat&logo=leaflet&logoColor=E5B5C7&labelColor=190B12)
-![Recharts icon](https://img.shields.io/badge/Recharts-701A3D?style=flat&logo=recharts&logoColor=E5B5C7&labelColor=190B12)
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,leaflet&theme=dark" height="48" alt="React, Vite, Tailwind CSS and Leaflet icons" />
+<img src="https://img.shields.io/badge/Recharts-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="Recharts badge" />
 
 **Backend**<br>
-![FastAPI, Express and SQLite icons](https://skillicons.dev/icons?i=fastapi,express,sqlite&theme=dark)
-![SQLAlchemy icon](https://img.shields.io/badge/SQLAlchemy-701A3D?style=flat&logo=sqlalchemy&logoColor=E5B5C7&labelColor=190B12)
-![Uvicorn icon](https://img.shields.io/badge/Uvicorn-701A3D?style=flat&logo=fastapi&logoColor=E5B5C7&labelColor=190B12)
+<img src="https://skillicons.dev/icons?i=fastapi,express,sqlite,sqlalchemy&theme=dark" height="48" alt="FastAPI, Express, SQLite and SQLAlchemy icons" />
+<img src="https://img.shields.io/badge/Uvicorn-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="Uvicorn badge" />
 
 **AI/ML**<br>
-![TensorFlow icon](https://skillicons.dev/icons?i=tensorflow&theme=dark)
-![Google Gemini API icon](https://img.shields.io/badge/Google%20Gemini%20API-701A3D?style=flat&logo=googlegemini&logoColor=E5B5C7&labelColor=190B12)
-![COCO SSD icon](https://img.shields.io/badge/COCO--SSD-701A3D?style=flat&logo=tensorflow&logoColor=E5B5C7&labelColor=190B12)
-![NumPy icon](https://img.shields.io/badge/NumPy-701A3D?style=flat&logo=numpy&logoColor=E5B5C7&labelColor=190B12)
-![Pandas icon](https://img.shields.io/badge/Pandas-701A3D?style=flat&logo=pandas&logoColor=E5B5C7&labelColor=190B12)
-
-**Blockchain**<br>
-No blockchain stack is used in the seven featured projects.
+<img src="https://skillicons.dev/icons?i=tensorflow,gemini,numpy,pandas&theme=dark" height="48" alt="TensorFlow, Google Gemini API, NumPy and Pandas icons" />
+<img src="https://img.shields.io/badge/COCO--SSD-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="COCO-SSD badge" />
 
 **Tools/Deploy**<br>
-![Node.js and npm icons](https://skillicons.dev/icons?i=nodejs,npm&theme=dark)
-![GitHub Pages icon](https://skillicons.dev/icons?i=github&theme=dark)
-![Vercel icon](https://skillicons.dev/icons?i=vercel&theme=dark)
-![Chrome Extensions icon](https://img.shields.io/badge/Chrome%20Extensions-701A3D?style=flat&logo=googlechrome&logoColor=E5B5C7&labelColor=190B12)
+<img src="https://skillicons.dev/icons?i=nodejs,npm,github,vercel,chrome&theme=dark" height="48" alt="Node.js, npm, GitHub Pages, Vercel and Chrome icons" />
 
 ![GitHub contributions](assets/section-stats.svg)
 
