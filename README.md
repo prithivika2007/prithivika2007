@@ -57,7 +57,7 @@ I’m **R Prithivika**, a second-year **B.Tech CSE (AI/ML)** student at **SRMIST
 
 ![GitHub contribution heatmap snapshot for prithivika2007](assets/contribution-heatmap.svg)
 
-*Real GitHub contribution-calendar data; snapshot retrieved 15 December 2026. See the [live contribution calendar](https://github.com/prithivika2007).*
+*This heatmap updates daily from real GitHub contribution data. See the [live contribution calendar](https://github.com/prithivika2007).*
 
 ![Find me](assets/section-connect.svg)
 
