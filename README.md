@@ -38,19 +38,20 @@ I’m **R Prithivika**, a second-year **B.Tech CSE (AI/ML)** student at **SRMIST
 <img src="https://skillicons.dev/icons?i=js,ts,html,css,py&theme=dark" height="48" alt="JavaScript, TypeScript, HTML, CSS and Python icons" />
 
 **Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,leaflet&theme=dark" height="48" alt="React, Vite, Tailwind CSS and Leaflet icons" />
-<img src="https://img.shields.io/badge/Recharts-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="Recharts badge" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" height="48" alt="React, Vite and Tailwind CSS icons" />
+<br>Also used: <img src="https://img.shields.io/badge/Leaflet-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=leaflet&logoColor=E5B5C7" height="28" alt="Leaflet badge" /><img src="https://img.shields.io/badge/Recharts-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12" height="28" alt="Recharts badge" />
 
 **Backend**<br>
-<img src="https://skillicons.dev/icons?i=fastapi,express,sqlite,sqlalchemy&theme=dark" height="48" alt="FastAPI, Express, SQLite and SQLAlchemy icons" />
-<img src="https://img.shields.io/badge/Uvicorn-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="Uvicorn badge" />
+<img src="https://skillicons.dev/icons?i=fastapi,express,sqlite&theme=dark" height="48" alt="FastAPI, Express and SQLite icons" />
+<br>Also used: <img src="https://img.shields.io/badge/SQLAlchemy-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=sqlalchemy&logoColor=E5B5C7" height="28" alt="SQLAlchemy badge" /><img src="https://img.shields.io/badge/Uvicorn-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12" height="28" alt="Uvicorn badge" />
 
 **AI/ML**<br>
-<img src="https://skillicons.dev/icons?i=tensorflow,gemini,numpy,pandas&theme=dark" height="48" alt="TensorFlow, Google Gemini API, NumPy and Pandas icons" />
-<img src="https://img.shields.io/badge/COCO--SSD-701A3D?style=for-the-badge&labelColor=190B12" height="48" alt="COCO-SSD badge" />
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" height="48" alt="TensorFlow icon" />
+<br>Also used: <img src="https://img.shields.io/badge/Google%20Gemini%20API-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=googlegemini&logoColor=E5B5C7" height="28" alt="Google Gemini API badge" /><img src="https://img.shields.io/badge/NumPy-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=numpy&logoColor=E5B5C7" height="28" alt="NumPy badge" /><img src="https://img.shields.io/badge/Pandas-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=pandas&logoColor=E5B5C7" height="28" alt="Pandas badge" /><img src="https://img.shields.io/badge/COCO--SSD-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12" height="28" alt="COCO-SSD badge" />
 
 **Tools/Deploy**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,npm,github,vercel,chrome&theme=dark" height="48" alt="Node.js, npm, GitHub Pages, Vercel and Chrome icons" />
+<img src="https://skillicons.dev/icons?i=nodejs,npm,github,vercel&theme=dark" height="48" alt="Node.js, npm, GitHub Pages and Vercel icons" />
+<br>Also used: <img src="https://img.shields.io/badge/Chrome%20Extensions-701A3D?style=for-the-badge&color=701A3D&labelColor=190B12&logo=googlechrome&logoColor=E5B5C7" height="28" alt="Chrome Extensions badge" />
 
 ![GitHub contributions](assets/section-stats.svg)
 
